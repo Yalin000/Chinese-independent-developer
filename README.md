@@ -24,6 +24,11 @@
 
 ## 3. 项目列表
 
+### 2026 年 12 月 2 号添加
+
+#### wqe1212(杭州) - [Github](https://github.com/wqe1212)
+* :white_check_mark: [造物 ZaoWu](https://github.com/wqe1212/zaowu)：Windows 桌面端开源 AI 短片创作工作室，输入点子由智能体拆出分镜与可执行流程，支持在节点画布中修改细节、三维机位预演及本机 FFmpeg 导出 1080P 成片（Apache-2.0 · v0.0.04 早鸟捉虫中） - [体验下载与吐槽反馈](https://github.com/wqe1212/zaowu/discussions/1)
+
 ### 2026 年 11 月 11 号添加
 
 #### Opie Studio(多伦多) - [网站](https://vvid.tv/home)
